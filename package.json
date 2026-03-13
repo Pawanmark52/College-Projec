@@ -1,0 +1,58 @@
+{
+	"name": "imcrypt",
+	"description": "An image encryption node-js cli - College Final Year Project",
+	"version": "2.0.0",
+	"license": "MIT",
+	"bin": {
+		"imcrypt": "index.js"
+	},
+	"author": "Pawan Soni, Pradhuman Singh Rajvi, Praful Rathore",
+	"contributors": [
+		{
+			"name": "Pawan Soni"
+		},
+		{
+			"name": "Pradhuman Singh Rajvi"
+		},
+		{
+			"name": "Praful Rathore"
+		}
+	],
+	"keywords": [
+		"imcrypt",
+		"encrypt",
+		"decrypt",
+		"image",
+		"cryptography",
+		"nodejs",
+		"cli",
+		"college-project",
+		"final-year-project"
+	],
+	"files": [
+		"index.js",
+		"utils"
+	],
+	"scripts": {
+		"format": "prettier --write \"./**/*.{js,json}\""
+	},
+	"dependencies": {
+		"chalk": "^5.0.0",
+		"cli-alerts": "^1.2.2",
+		"cli-handle-error": "^4.4.0",
+		"cli-handle-unhandled": "^1.1.1",
+		"cli-meow-help": "^2.0.2",
+		"cli-welcome": "^2.2.2",
+		"jimp": "^0.16.1",
+		"meow": "^9.0.0",
+		"ora": "^6.0.1"
+	},
+	"devDependencies": {
+		"prettier": "^2.5.1"
+	},
+	"main": "index.js",
+	"repository": {
+		"type": "git",
+		"url": "College Final Year Project"
+	}
+}
